@@ -1,0 +1,246 @@
+/* LAWYER 02 - Criminal Trial & Injury CSS */
+:root {
+    --bg-dark: #0a0b0e;
+    --bg-darker: #060708;
+    --bg-card: rgba(18, 19, 24, 0.75);
+    --crimson-primary: #e63946;
+    --crimson-glow: rgba(230, 57, 70, 0.4);
+    --crimson-subtle: rgba(230, 57, 70, 0.15);
+    --font-heading: 'Cabinet Grotesk', 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --text-white: #ffffff;
+    --text-muted: #94a3b8;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, .font-cabinet {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+}
+
+.text-crimson { color: var(--crimson-primary) !important; }
+.bg-crimson { background-color: var(--crimson-primary) !important; }
+.bg-crimson-subtle { background-color: var(--crimson-subtle) !important; }
+.bg-darker { background-color: var(--bg-darker); }
+.bg-matte-card { background-color: var(--bg-card); backdrop-filter: blur(16px); }
+.border-crimson { border-color: var(--crimson-primary) !important; }
+.border-crimson-subtle { border-color: rgba(230, 57, 70, 0.3) !important; }
+.border-white-10 { border-color: rgba(255, 255, 255, 0.08) !important; }
+.border-white-15 { border-color: rgba(255, 255, 255, 0.15) !important; }
+.py-6 { padding-top: 5.5rem; padding-bottom: 5.5rem; }
+.max-w-700 { max-width: 700px; }
+.max-w-900 { max-width: 900px; }
+.very-small { font-size: 0.8rem; }
+.cursor-pointer { cursor: pointer; }
+.space-y-2 > * + * { margin-top: 0.5rem; }
+.space-y-3 > * + * { margin-top: 0.75rem; }
+
+.emergency-defense-strip {
+    background: linear-gradient(90deg, #2e090c 0%, #111318 100%);
+    border-bottom: 1px solid rgba(230, 57, 70, 0.3);
+}
+
+.pulse-alert {
+    animation: alertPulse 1.4s infinite;
+}
+
+@keyframes alertPulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+.emergency-call:hover {
+    color: var(--crimson-primary) !important;
+}
+
+.defense-navbar {
+    background: rgba(10, 11, 14, 0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(230, 57, 70, 0.2);
+}
+
+.defense-brand-badge {
+    width: 44px;
+    height: 44px;
+    background: var(--crimson-subtle);
+    border: 1px solid var(--crimson-primary);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-title {
+    font-size: 1.35rem;
+    font-weight: 900;
+    color: #fff;
+    line-height: 1;
+    letter-spacing: 0.05em;
+}
+
+.brand-subtitle {
+    font-size: 0.65rem;
+    color: var(--crimson-primary);
+    letter-spacing: 0.18em;
+    font-weight: 700;
+}
+
+/* Nav Link Active Highlighting */
+.navbar-nav .nav-btn-link {
+    color: #cbd5e1 !important;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.55rem 0.95rem;
+    border-radius: 50px;
+    transition: all 0.25s ease;
+    border: 1px solid transparent;
+}
+
+.navbar-nav .nav-btn-link:hover {
+    color: #fff !important;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.navbar-nav .nav-btn-link.active,
+.navbar-nav .nav-btn-link:active {
+    color: var(--crimson-primary) !important;
+    background: rgba(230, 57, 70, 0.15) !important;
+    border-color: rgba(230, 57, 70, 0.4) !important;
+    box-shadow: 0 0 15px rgba(230, 57, 70, 0.2);
+}
+
+.btn-crimson-glow {
+    background: var(--crimson-primary);
+    color: #fff;
+    font-weight: 700;
+    border: 1px solid var(--crimson-primary);
+    box-shadow: 0 0 20px var(--crimson-glow);
+    transition: all 0.3s ease;
+}
+
+.btn-crimson-glow:hover {
+    background: #ff4d5d;
+    color: #fff;
+    box-shadow: 0 0 30px rgba(230, 57, 70, 0.7);
+    transform: translateY(-2px);
+}
+
+.btn-outline-crimson-matte {
+    color: var(--crimson-primary);
+    border: 1px solid var(--crimson-primary);
+    background: rgba(230, 57, 70, 0.08);
+    transition: all 0.3s ease;
+}
+
+.btn-outline-crimson-matte:hover {
+    background: var(--crimson-primary);
+    color: #fff;
+    box-shadow: 0 0 20px var(--crimson-glow);
+}
+
+.text-gradient-crimson {
+    background: linear-gradient(135deg, #e63946 0%, #ff7582 60%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Video Background */
+.hero-defense-section {
+    min-height: 88vh;
+    background-color: #0a0b0e;
+}
+
+.hero-bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 1;
+    opacity: 0.18;
+}
+
+.defense-matte-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 75% 25%, rgba(230, 57, 70, 0.15) 0%, rgba(10, 11, 14, 0.96) 65%);
+    z-index: 1;
+}
+
+.eval-select-card {
+    background: rgba(255, 255, 255, 0.03);
+    transition: all 0.2s ease;
+}
+
+.eval-select-card:hover {
+    background: rgba(230, 57, 70, 0.08);
+    border-color: var(--crimson-primary) !important;
+}
+
+.btn-slider-nav {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.btn-slider-nav:hover {
+    background: var(--crimson-primary);
+    color: #fff;
+    border-color: var(--crimson-primary);
+}
+
+.swiper-pagination-bullet-active {
+    background: var(--crimson-primary) !important;
+}
+
+.custom-defense-input {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #fff;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+}
+
+.custom-defense-input:focus {
+    background: rgba(255, 255, 255, 0.09);
+    border-color: var(--crimson-primary);
+    color: #fff;
+    box-shadow: 0 0 15px var(--crimson-glow);
+}
+
+.custom-defense-input option {
+    background: #121318;
+    color: #fff;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--crimson-primary);
+}

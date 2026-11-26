@@ -1,0 +1,233 @@
+/* LAWYER 01 - High-Stakes Corporate Litigation CSS */
+:root {
+    --bg-dark: #070d18;
+    --bg-darker: #040810;
+    --bg-card: rgba(14, 24, 40, 0.75);
+    --bronze-primary: #c5a059;
+    --bronze-glow: rgba(197, 160, 89, 0.35);
+    --bronze-subtle: rgba(197, 160, 89, 0.2);
+    --font-heading: 'Cinzel', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --text-white: #ffffff;
+    --text-muted: #94a3b8;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, .font-cinzel {
+    font-family: var(--font-heading);
+    letter-spacing: 0.03em;
+}
+
+.text-bronze { color: var(--bronze-primary) !important; }
+.bg-bronze { background-color: var(--bronze-primary) !important; }
+.bg-darker { background-color: var(--bg-darker); }
+.bg-matte-card { background-color: var(--bg-card); backdrop-filter: blur(16px); }
+.border-bronze { border-color: var(--bronze-primary) !important; }
+.border-bronze-subtle { border-color: var(--bronze-subtle) !important; }
+.border-white-10 { border-color: rgba(255, 255, 255, 0.08) !important; }
+.border-white-15 { border-color: rgba(255, 255, 255, 0.15) !important; }
+.py-6 { padding-top: 5.5rem; padding-bottom: 5.5rem; }
+.max-w-700 { max-width: 700px; }
+.very-small { font-size: 0.8rem; }
+.space-y-2 > * + * { margin-top: 0.5rem; }
+.space-y-3 > * + * { margin-top: 0.75rem; }
+
+.top-chambers-ribbon {
+    background: linear-gradient(90deg, #101622 0%, #1c180e 100%);
+    border-bottom: 1px solid var(--bronze-subtle);
+}
+
+.lawyer-navbar {
+    background: rgba(7, 13, 24, 0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--bronze-subtle);
+}
+
+.lawyer-brand-badge {
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--bronze-primary);
+    background: rgba(197, 160, 89, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.08em;
+    line-height: 1.1;
+}
+
+.brand-subtitle {
+    font-size: 0.62rem;
+    color: var(--bronze-primary);
+    letter-spacing: 0.22em;
+    font-weight: 600;
+}
+
+/* Nav Link Active Highlighting */
+.navbar-nav .nav-btn-link {
+    color: #cbd5e1 !important;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.55rem 0.95rem;
+    border-radius: 50px;
+    transition: all 0.25s ease;
+    border: 1px solid transparent;
+}
+
+.navbar-nav .nav-btn-link:hover {
+    color: #fff !important;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.navbar-nav .nav-btn-link.active,
+.navbar-nav .nav-btn-link:active {
+    color: var(--bronze-primary) !important;
+    background: rgba(197, 160, 89, 0.15) !important;
+    border-color: rgba(197, 160, 89, 0.4) !important;
+    box-shadow: 0 0 15px rgba(197, 160, 89, 0.2);
+}
+
+.btn-bronze-luxury {
+    background: linear-gradient(135deg, #c5a059 0%, #99742a 100%);
+    color: #070d18;
+    font-weight: 700;
+    border: 1px solid var(--bronze-primary);
+    box-shadow: 0 0 20px var(--bronze-glow);
+    transition: all 0.3s ease;
+}
+
+.btn-bronze-luxury:hover {
+    background: linear-gradient(135deg, #ecdcb9 0%, #c5a059 100%);
+    color: #070d18;
+    box-shadow: 0 0 30px rgba(197, 160, 89, 0.6);
+    transform: translateY(-2px);
+}
+
+.btn-outline-bronze-matte {
+    color: var(--bronze-primary);
+    border: 1px solid var(--bronze-primary);
+    background: rgba(197, 160, 89, 0.08);
+    transition: all 0.3s ease;
+}
+
+.btn-outline-bronze-matte:hover {
+    background: var(--bronze-primary);
+    color: #070d18;
+    box-shadow: 0 0 20px var(--bronze-glow);
+}
+
+.text-gradient-bronze {
+    background: linear-gradient(135deg, #c5a059 0%, #f3e5ab 60%, #87621c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Video Background */
+.hero-lawyer-section {
+    min-height: 88vh;
+    background-color: #070d18;
+}
+
+.hero-bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 1;
+    opacity: 0.18;
+}
+
+.lawyer-matte-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 75% 25%, rgba(197, 160, 89, 0.12) 0%, rgba(7, 13, 24, 0.96) 65%);
+    z-index: 1;
+}
+
+.verdict-matte-card {
+    transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.verdict-matte-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--bronze-primary) !important;
+}
+
+.btn-slider-nav {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.btn-slider-nav:hover {
+    background: var(--bronze-primary);
+    color: #070d18;
+    border-color: var(--bronze-primary);
+}
+
+.swiper-pagination-bullet-active {
+    background: var(--bronze-primary) !important;
+}
+
+.partner-img {
+    height: 320px;
+    object-fit: cover;
+}
+
+.custom-legal-input {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--bronze-subtle);
+    color: #fff;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+}
+
+.custom-legal-input:focus {
+    background: rgba(255, 255, 255, 0.09);
+    border-color: var(--bronze-primary);
+    color: #fff;
+    box-shadow: 0 0 15px var(--bronze-glow);
+}
+
+.custom-legal-input option {
+    background: #0e1828;
+    color: #fff;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--bronze-primary);
+}

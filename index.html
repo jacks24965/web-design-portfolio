@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Web Design Showcase | 6 Production-Ready Websites</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --border-color: rgba(255, 255, 255, 0.08);
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --cyan-glow: #38bdf8;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            min-height: 100vh;
+        }
+        .hero-glow {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 1000px;
+            height: 450px;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+            pointer-events: none;
+        }
+        .template-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+        }
+        .template-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(56, 189, 248, 0.5);
+            box-shadow: 0 25px 50px -15px rgba(0, 0, 0, 0.8), 0 0 30px rgba(56, 189, 248, 0.2);
+        }
+        .preview-wrapper {
+            height: 230px;
+            overflow: hidden;
+            position: relative;
+            background: #111827;
+        }
+        .preview-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .template-card:hover .preview-img {
+            transform: scale(1.06);
+        }
+        .badge-cat {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(11, 15, 25, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .btn-launch {
+            background: linear-gradient(135deg, #38bdf8, #2563eb);
+            color: #fff;
+            border: none;
+            border-radius: 12px;
+            padding: 10px 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-launch:hover {
+            color: #fff;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body class="py-5 position-relative">
+    <div class="hero-glow"></div>
+    <div class="container position-relative">
+        <div class="text-center mb-5">
+            <span class="badge bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25 px-3 py-2 rounded-pill fw-semibold mb-3">
+                <i class="fa-solid fa-gem me-1"></i> 6 Production-Grade Masterpieces
+            </span>
+            <h1 class="display-4 fw-extrabold mb-3 text-white">Commercial Web Design Portfolio</h1>
+            <p class="text-muted lead mx-auto" style="max-width: 700px;">
+                Engineered with semantic HTML5, modern CSS3, Bootstrap 5.3, Swiper.js sliders, interactive calculators, real clinical dental before-and-after image sliders, and 100% offline local assets.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <!-- DENTIST 01 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="template-card h-100 d-flex flex-column">
+                    <div class="preview-wrapper">
+                        <span class="badge-cat text-info border-info"><i class="fa-solid fa-tooth me-1"></i> Dentist</span>
+                        <img src="dentist-1/images/case_veneer_after.jpg" alt="Dentist 01 Smile Makeover" class="preview-img">
+                    </div>
+                    <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                        <div>
+                            <h4 class="fw-bold mb-1">Dentist 01</h4>
+                            <p class="text-info small mb-2 fw-semibold">Lumina Luxe Cosmetic &amp; Veneer Studio</p>
+                            <p class="text-muted small">Features real clinical Before &amp; After teeth comparison slider (stained &amp; chipped teeth to Swiss porcelain veneers, 45° crooked teeth alignment, open bite closure &amp; diastema repair).</p>
+                        </div>
+                        <div class="pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                            <span class="text-muted small"><i class="fa-solid fa-folder me-1"></i> dentist-1/</span>
+                            <a href="dentist-1/index.html" class="btn-launch"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Open Site</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DENTIST 02 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="template-card h-100 d-flex flex-column">
+                    <div class="preview-wrapper">
+                        <span class="badge-cat text-info border-info"><i class="fa-solid fa-cubes me-1"></i> Dentist</span>
+                        <img src="dentist-2/images/case_crooked_after.jpg" alt="Dentist 02 Reconstructive Surgery" class="preview-img">
+                    </div>
+                    <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                        <div>
+                            <h4 class="fw-bold mb-1">Dentist 02</h4>
+                            <p class="text-info small mb-2 fw-semibold">High-Tech 3D Maxillofacial &amp; Implant Center</p>
+                            <p class="text-muted small">Interactive 3D surgical case vault: crooked teeth mandibular realignment, emergency broken tooth trauma to titanium implant crown, and robotic guided surgery.</p>
+                        </div>
+                        <div class="pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                            <span class="text-muted small"><i class="fa-solid fa-folder me-1"></i> dentist-2/</span>
+                            <a href="dentist-2/index.html" class="btn-launch"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Open Site</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARPET 01 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="template-card h-100 d-flex flex-column">
+                    <div class="preview-wrapper">
+                        <span class="badge-cat text-warning border-warning"><i class="fa-solid fa-scroll me-1"></i> Carpet</span>
+                        <img src="carpet-1/images/asset_01_5084fe80.jpg" alt="Carpet 01" class="preview-img">
+                    </div>
+                    <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                        <div>
+                            <h4 class="fw-bold mb-1">Carpet 01</h4>
+                            <p class="text-warning small mb-2 fw-semibold">Royal Persian &amp; Antique Rug Atelier</p>
+                            <p class="text-muted small">Hand-knotted luxury rugs, interactive room size previewer, silk knots counter, and VIP collector inquiry.</p>
+                        </div>
+                        <div class="pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                            <span class="text-muted small"><i class="fa-solid fa-folder me-1"></i> carpet-1/</span>
+                            <a href="carpet-1/index.html" class="btn-launch"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Open Site</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARPET 02 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="template-card h-100 d-flex flex-column">
+                    <div class="preview-wrapper">
+                        <span class="badge-cat text-warning border-warning"><i class="fa-solid fa-spray-can-sparkles me-1"></i> Carpet</span>
+                        <img src="carpet-2/images/asset_01_0b33061b.jpg" alt="Carpet 02" class="preview-img">
+                    </div>
+                    <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                        <div>
+                            <h4 class="fw-bold mb-1">Carpet 02</h4>
+                            <p class="text-warning small mb-2 fw-semibold">Hydro-Steam Deep Restoration &amp; Cleaning</p>
+                            <p class="text-muted small">Interactive instant quote calculator (square feet &amp; fiber selection), step-by-step restoration process, and live emergency dispatch booking.</p>
+                        </div>
+                        <div class="pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                            <span class="text-muted small"><i class="fa-solid fa-folder me-1"></i> carpet-2/</span>
+                            <a href="carpet-2/index.html" class="btn-launch"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Open Site</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LAWYER 01 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="template-card h-100 d-flex flex-column">
+                    <div class="preview-wrapper">
+                        <span class="badge-cat text-danger border-danger"><i class="fa-solid fa-scale-balanced me-1"></i> Lawyer</span>
+                        <img src="lawyer-1/images/asset_01_526374ca.jpg" alt="Lawyer 01" class="preview-img">
+                    </div>
+                    <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                        <div>
+                            <h4 class="fw-bold mb-1">Lawyer 01</h4>
+                            <p class="text-danger small mb-2 fw-semibold">Elite Corporate &amp; Trial Attorneys</p>
+                            <p class="text-muted small">M&amp;A, high-stakes litigation, recovered damages stats, lead trial partners, and encrypted case review scheduler.</p>
+                        </div>
+                        <div class="pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                            <span class="text-muted small"><i class="fa-solid fa-folder me-1"></i> lawyer-1/</span>
+                            <a href="lawyer-1/index.html" class="btn-launch"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Open Site</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LAWYER 02 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="template-card h-100 d-flex flex-column">
+                    <div class="preview-wrapper">
+                        <span class="badge-cat text-danger border-danger"><i class="fa-solid fa-gavel me-1"></i> Lawyer</span>
+                        <img src="lawyer-2/images/asset_01_b4c483ee.jpg" alt="Lawyer 02" class="preview-img">
+                    </div>
+                    <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                        <div>
+                            <h4 class="fw-bold mb-1">Lawyer 02</h4>
+                            <p class="text-danger small mb-2 fw-semibold">Personal Injury &amp; Criminal Defense Champions</p>
+                            <p class="text-muted small">No-win no-fee guarantee, interactive compensation calculator, past verdict records ($48M+ won), and instant 24/7 hotline modal.</p>
+                        </div>
+                        <div class="pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                            <span class="text-muted small"><i class="fa-solid fa-folder me-1"></i> lawyer-2/</span>
+                            <a href="lawyer-2/index.html" class="btn-launch"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Open Site</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

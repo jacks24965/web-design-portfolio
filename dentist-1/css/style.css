@@ -1,0 +1,447 @@
+/* DENTIST 01 - Ultra-Aesthetic Matte CSS */
+:root {
+    --bg-dark: #090c12;
+    --bg-darker: #05070a;
+    --bg-card: rgba(16, 22, 32, 0.75);
+    --mint-neon: #00f5c4;
+    --mint-glow: rgba(0, 245, 196, 0.35);
+    --mint-subtle: rgba(0, 245, 196, 0.12);
+    --cyan-accent: #00d2ff;
+    --font-heading: 'Syne', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --text-white: #ffffff;
+    --text-muted: #94a3b8;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, .font-syne, .brand-title {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+}
+
+.text-mint { color: var(--mint-neon) !important; }
+.bg-mint { background-color: var(--mint-neon) !important; }
+.bg-mint-subtle { background-color: var(--mint-subtle) !important; }
+.bg-darker { background-color: var(--bg-darker); }
+.bg-matte-card { background-color: var(--bg-card); backdrop-filter: blur(16px); }
+.border-mint { border-color: var(--mint-neon) !important; }
+.border-mint-subtle { border-color: rgba(0, 245, 196, 0.3) !important; }
+.border-white-10 { border-color: rgba(255, 255, 255, 0.08) !important; }
+.border-white-15 { border-color: rgba(255, 255, 255, 0.15) !important; }
+.py-6 { padding-top: 5.5rem; padding-bottom: 5.5rem; }
+.max-w-700 { max-width: 700px; }
+.max-w-900 { max-width: 900px; }
+.very-small { font-size: 0.8rem; }
+.cursor-pointer { cursor: pointer; }
+.space-y-2 > * + * { margin-top: 0.5rem; }
+.space-y-3 > * + * { margin-top: 0.75rem; }
+
+.top-announcement {
+    background: linear-gradient(90deg, #09121a 0%, #0d1e2b 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.pulsing-dot {
+    width: 9px;
+    height: 9px;
+    background-color: var(--mint-neon);
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 10px var(--mint-neon);
+    animation: pulseGlow 1.8s infinite;
+}
+
+@keyframes pulseGlow {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.4); opacity: 0.5; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* Matte Glass Navbar & Active State Selection */
+.matte-navbar {
+    background: rgba(9, 12, 18, 0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.3s ease;
+}
+
+.brand-logo-gem {
+    width: 44px;
+    height: 44px;
+    background: var(--mint-subtle);
+    border: 1px solid var(--mint-neon);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-title {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.1;
+    letter-spacing: 0.05em;
+}
+
+.brand-subtitle {
+    font-size: 0.65rem;
+    color: var(--mint-neon);
+    letter-spacing: 0.22em;
+    font-weight: 700;
+}
+
+/* Nav Button Links & Highlighting */
+.navbar-nav .nav-btn-link {
+    color: #cbd5e1 !important;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.55rem 0.95rem;
+    border-radius: 50px;
+    transition: all 0.25s ease;
+    border: 1px solid transparent;
+}
+
+.navbar-nav .nav-btn-link:hover {
+    color: #fff !important;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+/* Active Highlight Selected State */
+.navbar-nav .nav-btn-link.active,
+.navbar-nav .nav-btn-link:active {
+    color: var(--mint-neon) !important;
+    background: rgba(0, 245, 196, 0.12) !important;
+    border-color: rgba(0, 245, 196, 0.4) !important;
+    box-shadow: 0 0 15px rgba(0, 245, 196, 0.2);
+}
+
+.btn-mint-glow {
+    background: var(--mint-neon);
+    color: #050a0f;
+    font-weight: 700;
+    border: 1px solid var(--mint-neon);
+    box-shadow: 0 0 20px var(--mint-glow);
+    transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.btn-mint-glow:hover {
+    background: #4efce0;
+    color: #050a0f;
+    box-shadow: 0 0 30px rgba(0, 245, 196, 0.6);
+    transform: translateY(-2px);
+}
+
+.btn-outline-matte {
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+}
+
+.btn-outline-matte:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    border-color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-outline-mint {
+    color: var(--mint-neon);
+    border: 1px solid var(--mint-neon);
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-mint:hover {
+    background: var(--mint-neon);
+    color: #050a0f;
+    box-shadow: 0 0 20px var(--mint-glow);
+}
+
+.text-gradient-mint {
+    background: linear-gradient(135deg, #00f5c4 0%, #70f4ff 50%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Hero Section with Video Background */
+.hero-video-section {
+    min-height: 88vh;
+    background-color: #090c12;
+}
+
+.hero-bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 1;
+    opacity: 0.22;
+    filter: saturate(1.2);
+}
+
+.hero-matte-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 75% 20%, rgba(0, 245, 196, 0.15) 0%, rgba(9, 12, 18, 0.94) 65%);
+    z-index: 1;
+}
+
+.hero-preview-img {
+    height: 480px;
+    object-fit: cover;
+}
+
+.floating-badge-box {
+    backdrop-filter: blur(16px);
+    background: rgba(16, 22, 32, 0.88);
+}
+
+@keyframes floatAnim {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.animate-float { animation: floatAnim 4s ease-in-out infinite; }
+.animate-float-reverse { animation: floatAnim 4.5s ease-in-out infinite reverse; }
+
+/* Swiper Services */
+.service-matte-card {
+    transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.service-matte-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--mint-neon) !important;
+    box-shadow: 0 20px 40px rgba(0, 245, 196, 0.12);
+}
+
+.featured-service-card {
+    background: linear-gradient(180deg, rgba(0, 245, 196, 0.08) 0%, rgba(16, 22, 32, 0.85) 100%);
+    border-color: var(--mint-neon) !important;
+}
+
+.btn-slider-nav {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.btn-slider-nav:hover {
+    background: var(--mint-neon);
+    color: #050a0f;
+    border-color: var(--mint-neon);
+}
+
+.swiper-pagination-bullet-active {
+    background: var(--mint-neon) !important;
+}
+
+/* Draggable Comparison Slider */
+.before-after-wrapper {
+    height: 480px;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Enhanced Clinical Case Comparison Styles */
+.case-tab-btn {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #cbd5e1;
+    border-radius: 50px;
+    padding: 10px 22px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.case-tab-btn:hover {
+    background: rgba(0, 242, 254, 0.12);
+    color: #fff;
+    border-color: rgba(0, 242, 254, 0.4);
+    transform: translateY(-2px);
+}
+.case-tab-btn.active {
+    background: linear-gradient(135deg, #00f2fe, #4facfe);
+    color: #0b0f19;
+    font-weight: 700;
+    border-color: transparent;
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.45);
+}
+.clinical-data-bar {
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid rgba(0, 242, 254, 0.2);
+    border-radius: 20px;
+}
+.case-proof-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+.case-proof-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(0, 242, 254, 0.35);
+    box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), 0 0 25px rgba(0, 242, 254, 0.12);
+}
+.case-split-thumb {
+    height: 190px;
+    object-fit: cover;
+    width: 100%;
+}
+.thumb-label {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+}
+
+.comparison-img {
+    height: 480px;
+    object-fit: cover;
+    display: block;
+}
+
+.comparison-overlay {
+    overflow: hidden;
+    clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%);
+    transition: clip-path 0.05s linear;
+}
+
+.comparison-handle {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 3px;
+    background: var(--mint-neon);
+    box-shadow: 0 0 15px var(--mint-neon);
+    pointer-events: none;
+    z-index: 10;
+    transform: translateX(-50%);
+}
+
+.handle-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 42px;
+    height: 42px;
+    background: var(--mint-neon);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px var(--mint-neon);
+}
+
+.comparison-slider-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: ew-resize;
+    z-index: 20;
+}
+
+/* Quiz Option Card */
+.quiz-select-card {
+    background: rgba(255, 255, 255, 0.03);
+    transition: all 0.2s ease;
+}
+
+.quiz-select-card:hover {
+    background: rgba(0, 245, 196, 0.08);
+    border-color: var(--mint-neon) !important;
+}
+
+/* Pricing Card */
+.pricing-matte-card {
+    transition: transform 0.35s ease;
+}
+
+.pricing-matte-card:hover {
+    transform: translateY(-8px);
+}
+
+.featured-pricing {
+    background: linear-gradient(180deg, #10242e 0%, #091219 100%);
+    transform: scale(1.02);
+}
+
+.badge-featured-pill {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--mint-neon);
+    color: #050a0f;
+    font-weight: 800;
+    font-size: 0.75rem;
+    padding: 0.3rem 1.2rem;
+    border-radius: 99px;
+    letter-spacing: 0.08em;
+}
+
+.custom-matte-input {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #fff;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+}
+
+.custom-matte-input:focus {
+    background: rgba(255, 255, 255, 0.09);
+    border-color: var(--mint-neon);
+    color: #fff;
+    box-shadow: 0 0 15px var(--mint-glow);
+}
+
+.custom-matte-input option {
+    background: #090c12;
+    color: #fff;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--mint-neon);
+}

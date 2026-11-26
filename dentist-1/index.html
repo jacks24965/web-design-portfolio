@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DENTIST 01 | Ultra-Aesthetic Cosmetic Dental Studio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Syne:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome 6 & Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- AOS Animation CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#dentistNav" data-bs-offset="120" tabindex="0">
+
+    <!-- Top Announcement Ribbon -->
+    <div class="top-announcement py-2 text-white">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2 text-sm">
+            <div class="d-flex align-items-center gap-2">
+                <span class="badge bg-mint text-dark fw-bold pulse-badge"><i class="fas fa-sparkles me-1"></i> EXCLUSIVE</span>
+                <span class="small">Next-Gen 3D Biometric Smile Simulations Complimentary with Online Booking</span>
+            </div>
+            <div class="d-none d-md-flex align-items-center gap-3 small">
+                <span><i class="fas fa-phone-alt text-mint me-1"></i> (800) 888-DENTIST</span>
+                <span class="text-white-50">|</span>
+                <span><i class="fas fa-clock text-mint me-1"></i> Mon-Sat: 8:00 AM - 8:00 PM</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Matte-Glass Navbar -->
+    <nav id="dentistNav" class="navbar navbar-expand-xl navbar-dark sticky-top matte-navbar py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                <div class="brand-logo-gem">
+                    <i class="fa-solid fa-tooth text-mint fs-4"></i>
+                </div>
+                <div>
+                    <span class="brand-title">DENTIST 01</span>
+                    <span class="brand-subtitle d-block">AESTHETIC &amp; IMPLANT STUDIO</span>
+                </div>
+            </a>
+
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navContent">
+                <!-- Nav Links with Active Indicator -->
+                <ul class="navbar-nav mx-auto mb-2 mb-xl-0 gap-1" id="mainNavLinks">
+                    <li class="nav-item">
+                        <a class="nav-link nav-btn-link active" href="#home" data-section="home">
+                            <i class="fas fa-house me-1 small"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-btn-link" href="#about" data-section="about">
+                            <i class="fas fa-circle-info me-1 small"></i>About
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-btn-link" href="#services" data-section="services">
+                            <i class="fas fa-wand-magic-sparkles me-1 small"></i>Services
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-btn-link" href="#comparison" data-section="comparison">
+                            <i class="fas fa-sliders me-1 small"></i>Before/After
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-btn-link" href="#quiz" data-section="quiz">
+                            <i class="fas fa-brain me-1 small"></i>Smile Quiz
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-btn-link" href="#pricing" data-section="pricing">
+                            <i class="fas fa-tags me-1 small"></i>Pricing
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-btn-link" href="#testimonials" data-section="testimonials">
+                            <i class="fas fa-star me-1 small"></i>Reviews
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-btn-link" href="#contact" data-section="contact">
+                            <i class="fas fa-envelope me-1 small"></i>Contact
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-2">
+                    <button class="btn btn-mint-glow px-4 py-2 rounded-pill fw-bold" data-bs-toggle="modal" data-bs-target="#bookModal">
+                        <i class="fas fa-calendar-check me-2"></i>Book Visit
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Real Video Background -->
+    <header id="home" class="hero-video-section position-relative d-flex align-items-center overflow-hidden">
+        <!-- Background Video with Fallback -->
+        <video autoplay muted loop playsinline class="hero-bg-video">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-dentist-working-on-a-patients-teeth-42209-large.mp4" type="video/mp4">
+        </video>
+        <div class="hero-matte-overlay"></div>
+
+        <div class="container position-relative z-2 py-5">
+            <div class="row align-items-center min-vh-80 py-5">
+                <div class="col-lg-8" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill hero-pill mb-4 border border-mint-subtle">
+                        <span class="pulsing-dot"></span>
+                        <span class="text-mint fw-bold small text-uppercase tracking-wider">PREMIER COSMETIC DENTISTRY</span>
+                    </div>
+
+                    <h1 class="display-2 fw-black text-white hero-headline mb-4">
+                        Mastery in Every <br>
+                        <span class="text-gradient-mint">Bespoke Smile.</span>
+                    </h1>
+
+                    <p class="lead text-light-70 mb-5 hero-lead max-w-700">
+                        Experience painless 3D laser dentistry, Swiss porcelain veneers, and robotic-guided dental implants in a luxury boutique spa environment. Zero anxiety. 100% precision.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3 mb-5">
+                        <button class="btn btn-mint-glow btn-lg px-4 py-3 rounded-pill fw-bold" data-bs-toggle="modal" data-bs-target="#bookModal">
+                            <i class="fas fa-calendar-plus me-2"></i>Schedule Free Consultation
+                        </button>
+                        <a href="#comparison" class="btn btn-outline-matte btn-lg px-4 py-3 rounded-pill fw-bold">
+                            <i class="fas fa-play-circle me-2 text-mint"></i>View Transformations
+                        </a>
+                    </div>
+
+                    <!-- Live Clinic Stats -->
+                    <div class="d-inline-flex align-items-center gap-3 p-3 rounded-4 matte-status-card border border-white-10">
+                        <div class="status-indicator-box bg-mint-subtle text-mint rounded-circle p-2">
+                            <i class="fas fa-user-check fs-5"></i>
+                        </div>
+                        <div>
+                            <div class="small text-white-50">Live Schedule Status:</div>
+                            <div class="fw-bold text-white small"><span class="badge bg-success me-1">Available</span> Next Open VIP Slot: Tomorrow, 11:15 AM</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mt-5 mt-lg-0" data-aos="zoom-in" data-aos-duration="1200">
+                    <div class="hero-floating-card-wrapper position-relative">
+                        <img src="images/asset_01_a8416b4b.jpg" alt="Cosmetic Smile" class="img-fluid rounded-5 shadow-2xl hero-preview-img border border-white-15">
+                        
+                        <!-- Floating Review Badge -->
+                        <div class="floating-badge-box p-3 rounded-4 matte-glass border border-white-15 position-absolute top-0 end-0 m-3 shadow-lg animate-float">
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <div class="text-warning small">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <span class="text-white fw-bold small">4.99 / 5</span>
+                            </div>
+                            <span class="text-white-50 very-small d-block">Over 2,400 Verified Reviews</span>
+                        </div>
+
+                        <!-- Floating Tech Badge -->
+                        <div class="floating-badge-box p-3 rounded-4 matte-glass border border-white-15 position-absolute bottom-0 start-0 m-3 shadow-lg animate-float-reverse">
+                            <div class="d-flex align-items-center gap-3">
+                                <i class="fas fa-shield-halved text-mint fs-3"></i>
+                                <div>
+                                    <div class="text-white fw-bold small">Painless AI Lasers</div>
+                                    <span class="text-white-50 very-small">No Drills • Fast Recovery</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Key Metrics Ribbon -->
+    <section class="metrics-ribbon py-4 border-top border-bottom border-white-10">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="display-5 fw-black text-mint font-syne">14,500+</div>
+                    <span class="text-white-50 small">Smiles Sculpted</span>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="display-5 fw-black text-white font-syne">99.8%</div>
+                    <span class="text-white-50 small">Patient Approval</span>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="display-5 fw-black text-mint font-syne">0% APR</div>
+                    <span class="text-white-50 small">Up to 24 Mos Financing</span>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="display-5 fw-black text-white font-syne">25+ Yrs</div>
+                    <span class="text-white-50 small">Clinical Excellence</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-6">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="position-relative">
+                        <img src="images/asset_02_7dbbe470.jpg" alt="Dental Lounge" class="img-fluid rounded-5 shadow-2xl border border-white-10">
+                        <div class="about-badge p-4 rounded-4 bg-mint text-dark position-absolute bottom-0 end-0 m-4 shadow-2xl">
+                            <span class="display-6 fw-black d-block font-syne">#1</span>
+                            <span class="fw-bold small text-uppercase">Aesthetic Clinic Award 2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <span class="section-tag text-mint fw-bold small text-uppercase">THE DENTIST 01 PHILOSOPHY</span>
+                    <h2 class="display-4 fw-black text-white mb-4">A Medical Spa Built Around Your Absolute Comfort.</h2>
+                    <p class="text-light-70 mb-4">
+                        Say goodbye to sterile smells and intimidating clinical machinery. Our studio is custom engineered with calming aromatherapy, noise-canceling headsets, and 3D virtual smile previews that let you test your dream smile before a single tooth is touched.
+                    </p>
+
+                    <div class="row g-4 mb-4">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="icon-round bg-mint-subtle text-mint rounded-3 p-3">
+                                    <i class="fas fa-cube fs-4"></i>
+                                </div>
+                                <div>
+                                    <h5 class="text-white fw-bold mb-1">60-Sec 3D Optical Scans</h5>
+                                    <p class="text-white-50 very-small mb-0">No gooey impression trays. High-speed laser accuracy.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="icon-round bg-mint-subtle text-mint rounded-3 p-3">
+                                    <i class="fas fa-gem fs-4"></i>
+                                </div>
+                                <div>
+                                    <h5 class="text-white fw-bold mb-1">Swiss Master Ceramists</h5>
+                                    <p class="text-white-50 very-small mb-0">Individually layered porcelain with lifelike optical luminescence.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-3 pt-3 border-top border-white-10">
+                        <img src="images/asset_03_392b9f42.jpg" alt="Chief Doctor" class="rounded-circle border border-mint" width="55" height="55">
+                        <div>
+                            <h6 class="text-white fw-bold mb-0">Dr. Alistair Sterling, DDS, FAGD</h6>
+                            <span class="text-mint very-small">Founder &amp; Chief Cosmetic Surgeon • Harvard Dental Graduate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Swiper Carousel Section -->
+    <section id="services" class="services-section py-6 bg-darker position-relative">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-5" data-aos="fade-up">
+                <div>
+                    <span class="section-tag text-mint fw-bold small text-uppercase">SIGNATURE PROCEDURES</span>
+                    <h2 class="display-4 fw-black text-white mb-0">World-Class Cosmetic Specializations</h2>
+                </div>
+                <!-- Swiper Navigation Buttons -->
+                <div class="d-flex gap-2">
+                    <button class="btn btn-slider-nav prev-service" aria-label="Previous"><i class="fas fa-arrow-left"></i></button>
+                    <button class="btn btn-slider-nav next-service" aria-label="Next"><i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Swiper Slider Container -->
+            <div class="swiper servicesSwiper" data-aos="fade-up" data-aos-delay="150">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <div class="service-matte-card p-4 rounded-5 border border-white-10 bg-matte-card h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="service-icon-pill mb-4 text-mint bg-mint-subtle rounded-4 p-3 d-inline-block">
+                                    <i class="fas fa-gem fs-3"></i>
+                                </div>
+                                <h4 class="text-white fw-bold mb-2">Porcelain Veneers</h4>
+                                <p class="text-white-50 small mb-4">Ultra-thin, custom hand-crafted ceramic shells engineered to close gaps, fix chips, and create permanent radiant alignment.</p>
+                                <ul class="list-unstyled text-light-70 very-small space-y-2 mb-4">
+                                    <li><i class="fas fa-check text-mint me-2"></i>Same-day 3D digital smile blueprint</li>
+                                    <li><i class="fas fa-check text-mint me-2"></i>Zero to minimal enamel reduction</li>
+                                    <li><i class="fas fa-check text-mint me-2"></i>20+ year stain-resistant longevity</li>
+                                </ul>
+                            </div>
+                            <button class="btn btn-outline-mint rounded-pill w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#bookModal">Explore Veneers</button>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <div class="service-matte-card p-4 rounded-5 border border-mint bg-matte-card h-100 d-flex flex-column justify-content-between featured-service-card">
+                            <span class="badge bg-mint text-dark fw-bold position-absolute top-0 end-0 m-4">MOST POPULAR</span>
+                            <div>
+                                <div class="service-icon-pill mb-4 text-mint bg-mint-subtle rounded-4 p-3 d-inline-block">
+                                    <i class="fas fa-smile-beam fs-3"></i>
+                                </div>
+                                <h4 class="text-white fw-bold mb-2">Full Smile Architecture</h4>
+                                <p class="text-white-50 small mb-4">Complete aesthetic and functional smile rejuvenation combining bite alignment, laser gum sculpting, and veneer artistry.</p>
+                                <ul class="list-unstyled text-light-70 very-small space-y-2 mb-4">
+                                    <li><i class="fas fa-check text-mint me-2"></i>Virtual facial harmony simulation</li>
+                                    <li><i class="fas fa-check text-mint me-2"></i>Painless soft-tissue laser balancing</li>
+                                    <li><i class="fas fa-check text-mint me-2"></i>Comprehensive lifetime craftsmanship warranty</li>
+                                </ul>
+                            </div>
+                            <button class="btn btn-mint-glow rounded-pill w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#bookModal">Reserve Makeover</button>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <div class="service-matte-card p-4 rounded-5 border border-white-10 bg-matte-card h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="service-icon-pill mb-4 text-mint bg-mint-subtle rounded-4 p-3 d-inline-block">
+                                    <i class="fas fa-bolt fs-3"></i>
+                                </div>
+                                <h4 class="text-white fw-bold mb-2">Laser Teeth Whitening</h4>
+                                <p class="text-white-50 small mb-4">Lift years of coffee, tea, and age stains up to 8 shades in a single 45-minute clinical laser session with zero tooth sensitivity.</p>
+                                <ul class="list-unstyled text-light-70 very-small space-y-2 mb-4">
+                                    <li><i class="fas fa-check text-mint me-2"></i>Desensitizing biological formula</li>
+                                    <li><i class="fas fa-check text-mint me-2"></i>Instant 45-minute session</li>
+                                    <li><i class="fas fa-check text-mint me-2"></i>Includes custom take-home touchup kit</li>
+                                </ul>
+                            </div>
+                            <button class="btn btn-outline-mint rounded-pill w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#bookModal">Book Whitening</button>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="swiper-slide">
+                        <div class="service-matte-card p-4 rounded-5 border border-white-10 bg-matte-card h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="service-icon-pill mb-4 text-mint bg-mint-subtle rounded-4 p-3 d-inline-block">
+                                    <i class="fas fa-tooth fs-3"></i>
+                                </div>
+                                <h4 class="text-white fw-bold mb-2">3D Guided Implants</h4>
+                                <p class="text-white-50 small mb-4">Permanent, bio-inert replacement for missing teeth using computer-guided surgical navigation for same-day loaded crowns.</p>
+                                <ul class="list-unstyled text-light-70 very-small space-y-2 mb-4">
+                                    <li><i class="fas fa-check text-mint me-2"></i>Titanium &amp; metal-free Zirconia options</li>
+                                    <li><i class="fas fa-check text-mint me-2"></i>Same-day tooth restoration</li>
+                                    <li><i class="fas fa-check text-mint me-2"></i>Lifetime biological osseointegration</li>
+                                </ul>
+                            </div>
+                            <button class="btn btn-outline-mint rounded-pill w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#bookModal">Explore Implants</button>
+                        </div>
+                    </div>
+
+                    <!-- Slide 5 -->
+                    <div class="swiper-slide">
+                        <div class="service-matte-card p-4 rounded-5 border border-white-10 bg-matte-card h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="service-icon-pill mb-4 text-mint bg-mint-subtle rounded-4 p-3 d-inline-block">
+                                    <i class="fas fa-glasses fs-3"></i>
+                                </div>
+                                <h4 class="text-white fw-bold mb-2">Invisalign® Diamond Elite</h4>
+                                <p class="text-white-50 small mb-4">Clear, removable invisible aligners. Straighten crooked teeth and optimize bite mechanics 50% faster than traditional braces.</p>
+                                <ul class="list-unstyled text-light-70 very-small space-y-2 mb-4">
+                                    <li><i class="fas fa-check text-mint me-2"></i>Itero 3D AI outcome visualizer</li>
+                                    <li><i class="fas fa-check text-mint me-2"></i>Remote weekly check-ins</li>
+                                    <li><i class="fas fa-check text-mint me-2"></i>Zero dietary restrictions</li>
+                                </ul>
+                            </div>
+                            <button class="btn btn-outline-mint rounded-pill w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#bookModal">Explore Invisalign</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination mt-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Draggable Before / After Comparison Slider -->
+    <section id="comparison" class="comparison-section py-6">
+        <div class="container">
+            <div class="text-center max-w-700 mx-auto mb-4" data-aos="fade-up">
+                <span class="section-tag text-mint fw-bold small text-uppercase tracking-wider">VERIFIED CLINICAL RESULTS</span>
+                <h2 class="display-4 fw-black text-white mb-2">Real Teeth. Real Transformations.</h2>
+                <p class="text-white-50">Compare authentic before &amp; after clinical photography from our aesthetic dental suites. Drag the slider to reveal how damaged, stained, and crooked teeth are restored to perfection.</p>
+            </div>
+
+            <!-- Interactive Case Selector Tabs -->
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" data-aos="fade-up" data-aos-delay="100">
+                <button class="case-tab-btn active" data-case="veneer">
+                    <i class="fa-solid fa-tooth me-2 text-warning"></i>Case 01: Stained &amp; Chipped Enamel
+                </button>
+                <button class="case-tab-btn" data-case="crooked">
+                    <i class="fa-solid fa-arrows-spin me-2 text-info"></i>Case 02: 45° Crooked Teeth Alignment
+                </button>
+                <button class="case-tab-btn" data-case="openbite">
+                    <i class="fa-solid fa-arrows-to-dot me-2 text-danger"></i>Case 03: Severe Open Bite Closure
+                </button>
+                <button class="case-tab-btn" data-case="gap">
+                    <i class="fa-solid fa-arrows-left-right me-2 text-primary"></i>Case 04: Midline Diastema Gap
+                </button>
+            </div>
+
+            <!-- Draggable Comparison Frame -->
+            <div class="row justify-content-center mb-4" data-aos="zoom-in" data-aos-duration="1000">
+                <div class="col-lg-9">
+                    <div class="before-after-wrapper position-relative rounded-5 overflow-hidden shadow-2xl border border-mint-subtle" id="beforeAfterContainer">
+                        <!-- Before Image (Base) -->
+                        <img src="images/case_veneer_before.jpg" alt="Before Restoration" class="w-100 comparison-img comparison-before" id="compBeforeImg">
+                        <span class="badge bg-danger bg-opacity-75 text-white position-absolute bottom-0 start-0 m-3 m-md-4 fw-bold p-2 px-3 border border-danger border-opacity-50" id="beforeBadgeText">
+                            <i class="fa-solid fa-triangle-exclamation me-1"></i> BEFORE: Stained &amp; Chipped Enamel
+                        </span>
+
+                        <!-- After Image (Overlay with Clip-Path) -->
+                        <div class="comparison-overlay position-absolute top-0 start-0 w-100 h-100" id="comparisonOverlay">
+                            <img src="images/case_veneer_after.jpg" alt="After Lumina Restoration" class="w-100 comparison-img comparison-after" id="compAfterImg">
+                            <span class="badge bg-mint text-dark position-absolute bottom-0 end-0 m-3 m-md-4 fw-bold p-2 px-3 shadow" id="afterBadgeText">
+                                <i class="fa-solid fa-sparkles me-1"></i> AFTER: 8 Swiss E.Max Veneers
+                            </span>
+                        </div>
+
+                        <!-- Draggable Divider Line & Handle -->
+                        <div class="comparison-handle" id="comparisonHandle">
+                            <div class="handle-circle">
+                                <i class="fas fa-arrows-left-right text-dark"></i>
+                            </div>
+                        </div>
+
+                        <!-- Range Slider Input -->
+                        <input type="range" min="0" max="100" value="50" class="comparison-slider-input" id="comparisonRange" aria-label="Comparison Slider">
+                    </div>
+
+                    <div class="text-center mt-3 mb-4">
+                        <span class="text-white-50 small"><i class="fas fa-hand-pointer text-mint me-1"></i> Drag slider left or right to inspect tooth surfaces</span>
+                    </div>
+
+                    <!-- Clinical Data Bar -->
+                    <div class="clinical-data-bar p-3 p-md-4 text-white">
+                        <div class="row g-3 align-items-center">
+                            <div class="col-md-3 border-end border-white-10">
+                                <span class="text-white-50 very-small d-block text-uppercase fw-bold">Patient Case</span>
+                                <span class="fw-bold text-mint" id="casePatient">Sarah M., Age 34 — Beverly Hills</span>
+                            </div>
+                            <div class="col-md-4 border-end border-white-10">
+                                <span class="text-white-50 very-small d-block text-uppercase fw-bold">Primary Diagnosis</span>
+                                <span class="small" id="caseDiagnosis">Grade 3 tetracycline yellowing, micro-cracks &amp; worn incisal edges.</span>
+                            </div>
+                            <div class="col-md-3 border-end border-white-10">
+                                <span class="text-white-50 very-small d-block text-uppercase fw-bold">Treatment Applied</span>
+                                <span class="small fw-semibold text-white" id="caseTreatment">Minimal-prep Swiss E.Max Veneers + Gum Laser</span>
+                            </div>
+                            <div class="col-md-2 text-md-center">
+                                <span class="text-white-50 very-small d-block text-uppercase fw-bold">Procedure</span>
+                                <span class="badge bg-mint text-dark fw-bold" id="caseDuration">2 Visits / 14 Days</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Clinical Proof Cards Grid -->
+            <div class="row g-4 mt-2" data-aos="fade-up">
+                <!-- Proof Card 1: Crooked Teeth -->
+                <div class="col-md-4">
+                    <div class="case-proof-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="row g-0">
+                                <div class="col-6 position-relative border-end border-dark">
+                                    <img src="images/case_crooked_before.jpg" alt="Crooked teeth before" class="case-split-thumb">
+                                    <span class="thumb-label bg-danger text-white">BEFORE</span>
+                                </div>
+                                <div class="col-6 position-relative">
+                                    <img src="images/case_crooked_after.jpg" alt="Straight teeth after" class="case-split-thumb">
+                                    <span class="thumb-label bg-mint text-dark">AFTER</span>
+                                </div>
+                            </div>
+                            <div class="p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h6 class="text-white fw-bold mb-0">Severe Crooked Crowding</h6>
+                                    <span class="badge bg-info bg-opacity-25 text-info">Aligners</span>
+                                </div>
+                                <p class="text-white-50 very-small mb-0">Lower anterior teeth were rotated 45° with severe overlapping and bite collision. Completely leveled and aligned in 11 months with zero extractions.</p>
+                            </div>
+                        </div>
+                        <div class="p-3 pt-0">
+                            <button class="btn btn-sm btn-outline-mint rounded-pill w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#bookModal">
+                                Consult for Crooked Teeth
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proof Card 2: Open Bite -->
+                <div class="col-md-4">
+                    <div class="case-proof-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="row g-0">
+                                <div class="col-6 position-relative border-end border-dark">
+                                    <img src="images/case_openbite_before.jpg" alt="Open bite before" class="case-split-thumb">
+                                    <span class="thumb-label bg-danger text-white">BEFORE</span>
+                                </div>
+                                <div class="col-6 position-relative">
+                                    <img src="images/case_openbite_after.jpg" alt="Open bite after" class="case-split-thumb">
+                                    <span class="thumb-label bg-mint text-dark">AFTER</span>
+                                </div>
+                            </div>
+                            <div class="p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h6 class="text-white fw-bold mb-0">Anterior Open Bite Repair</h6>
+                                    <span class="badge bg-danger bg-opacity-25 text-danger">Orthodontics</span>
+                                </div>
+                                <p class="text-white-50 very-small mb-0">Incisors had zero vertical overlap, preventing chewing and creating a gap. Occlusion completely closed and balanced for a symmetrical Hollywood smile arc.</p>
+                            </div>
+                        </div>
+                        <div class="p-3 pt-0">
+                            <button class="btn btn-sm btn-outline-mint rounded-pill w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#bookModal">
+                                Fix My Open Bite
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proof Card 3: Diastema Gap -->
+                <div class="col-md-4">
+                    <div class="case-proof-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="row g-0">
+                                <div class="col-6 position-relative border-end border-dark">
+                                    <img src="images/case_gap_before.jpg" alt="Diastema before" class="case-split-thumb">
+                                    <span class="thumb-label bg-danger text-white">BEFORE</span>
+                                </div>
+                                <div class="col-6 position-relative">
+                                    <img src="images/case_gap_after.jpg" alt="Diastema after" class="case-split-thumb">
+                                    <span class="thumb-label bg-mint text-dark">AFTER</span>
+                                </div>
+                            </div>
+                            <div class="p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h6 class="text-white fw-bold mb-0">3.5mm Midline Gap Closure</h6>
+                                    <span class="badge bg-warning bg-opacity-25 text-warning">Diastema</span>
+                                </div>
+                                <p class="text-white-50 very-small mb-0">Large central gap causing phonetic speech whistling and insecurity. Closed permanently with natural enamel contact points and zero relapse.</p>
+                            </div>
+                        </div>
+                        <div class="p-3 pt-0">
+                            <button class="btn btn-sm btn-outline-mint rounded-pill w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#bookModal">
+                                Close Teeth Gap
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Smile Quiz / Cost Estimator -->
+    <section id="quiz" class="quiz-section py-6 bg-darker">
+        <div class="container">
+            <div class="quiz-matte-box max-w-900 mx-auto p-4 p-md-5 rounded-5 border border-mint-subtle bg-matte-card shadow-2xl" data-aos="fade-up">
+                <div class="text-center mb-4">
+                    <span class="badge bg-mint-subtle text-mint px-3 py-1 rounded-pill mb-2 fw-bold">INTERACTIVE SMILE CONSULTANT</span>
+                    <h2 class="display-5 fw-black text-white">Find Your Ideal Treatment &amp; Cost in 60s</h2>
+                    <p class="text-white-50 small">Select your primary aesthetic objective to unlock your tailored treatment roadmap.</p>
+                </div>
+
+                <div id="quizStepContainer">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="quiz-select-card p-3 rounded-4 border border-white-10 d-block cursor-pointer">
+                                <input type="radio" name="dentistGoal" value="whitening" class="me-2" checked>
+                                <span class="text-white fw-bold">Discoloration &amp; Staining</span>
+                                <span class="d-block text-white-50 very-small">Lift coffee, tea, wine, or age yellowing</span>
+                            </label>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="quiz-select-card p-3 rounded-4 border border-white-10 d-block cursor-pointer">
+                                <input type="radio" name="dentistGoal" value="veneers" class="me-2">
+                                <span class="text-white fw-bold">Chips, Spacing &amp; Gaps</span>
+                                <span class="d-block text-white-50 very-small">Fix worn enamel and asymmetry</span>
+                            </label>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="quiz-select-card p-3 rounded-4 border border-white-10 d-block cursor-pointer">
+                                <input type="radio" name="dentistGoal" value="invisalign" class="me-2">
+                                <span class="text-white fw-bold">Crookedness or Overbite</span>
+                                <span class="d-block text-white-50 very-small">Need discreet clear tooth straightening</span>
+                            </label>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="quiz-select-card p-3 rounded-4 border border-white-10 d-block cursor-pointer">
+                                <input type="radio" name="dentistGoal" value="implants" class="me-2">
+                                <span class="text-white fw-bold">Missing Teeth / Full Rebuild</span>
+                                <span class="d-block text-white-50 very-small">Total 3D architectural restoration</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 text-end">
+                        <button type="button" class="btn btn-mint-glow rounded-pill px-4" id="btnRunQuiz">
+                            Generate My Plan <i class="fas fa-arrow-right ms-2"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quiz Output Box -->
+                <div class="quiz-output-box d-none text-center p-4 rounded-4 bg-mint-subtle border border-mint mt-4" id="quizOutputBox">
+                    <i class="fas fa-circle-check text-mint display-4 mb-3"></i>
+                    <h4 class="text-white fw-bold" id="quizOutputTitle">Recommended: Swiss Porcelain Veneers</h4>
+                    <p class="text-light-70 mb-3" id="quizOutputDesc">Hand-sculpted porcelain shells will resolve your spacing and symmetry with permanent luminescence.</p>
+                    <div class="d-inline-block p-3 rounded-3 bg-darker border border-white-10 mb-4">
+                        <span class="text-white-50 very-small d-block">Estimated Investment:</span>
+                        <span class="text-mint fs-3 fw-bold font-syne" id="quizOutputPrice">$1,150 - $1,450 / tooth</span>
+                        <span class="text-white-50 very-small d-block">or as low as $89/mo with 0% APR</span>
+                    </div>
+                    <div>
+                        <button type="button" class="btn btn-mint-glow rounded-pill px-4 me-2" data-bs-toggle="modal" data-bs-target="#bookModal">Claim Free 3D Scan</button>
+                        <button type="button" class="btn btn-outline-light rounded-pill px-3" id="btnResetQuiz">Retake</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section with VIP Switcher -->
+    <section id="pricing" class="pricing-section py-6">
+        <div class="container">
+            <div class="text-center max-w-700 mx-auto mb-5" data-aos="fade-up">
+                <span class="section-tag text-mint fw-bold small text-uppercase">TRANSPARENT VALUE</span>
+                <h2 class="display-4 fw-black text-white mb-3">Clear &amp; Predictable Investment</h2>
+                <p class="text-white-50">No surprise clinical charges. Every plan includes 3D biometric diagnostics, comprehensive aftercare, and warranty.</p>
+
+                <!-- Switcher Toggle -->
+                <div class="d-inline-flex align-items-center gap-3 p-2 rounded-pill bg-matte-glass border border-white-15 mt-3">
+                    <span class="small fw-semibold text-white">Standard Fee</span>
+                    <div class="form-check form-switch mb-0">
+                        <input class="form-check-input custom-switch cursor-pointer" type="checkbox" id="pricingVIPSwitch">
+                    </div>
+                    <span class="small fw-bold text-mint">VIP Membership (Save 20%)</span>
+                </div>
+            </div>
+
+            <div class="row g-4 align-items-stretch" data-aos="fade-up" data-aos-delay="150">
+                <!-- Tier 1 -->
+                <div class="col-lg-4">
+                    <div class="pricing-matte-card p-4 p-md-5 rounded-5 border border-white-10 bg-matte-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="text-white fw-bold mb-0">Hygiene &amp; Polish</h4>
+                                <span class="badge bg-secondary-subtle text-white small">Preventive</span>
+                            </div>
+                            <p class="text-white-50 small mb-4">Complete oral health foundation, Airflow laser polish, and bio-mineralization.</p>
+                            <div class="price-val-box mb-4">
+                                <span class="display-5 fw-black text-white font-syne price-text" data-standard="$390" data-vip="$290">$390</span>
+                                <span class="text-white-50">/ session</span>
+                            </div>
+                            <ul class="list-unstyled text-light-70 very-small space-y-3 mb-5">
+                                <li><i class="fas fa-check text-mint me-2"></i>Full 3D digital laser x-rays</li>
+                                <li><i class="fas fa-check text-mint me-2"></i>Swiss Airflow® guided biofilm removal</li>
+                                <li><i class="fas fa-check text-mint me-2"></i>Oral biomarker cancer screening</li>
+                                <li><i class="fas fa-check text-mint me-2"></i>Enamel remineralization varnish</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-outline-mint rounded-pill w-100 fw-bold py-3" data-bs-toggle="modal" data-bs-target="#bookModal">Book Hygiene</button>
+                    </div>
+                </div>
+
+                <!-- Tier 2 -->
+                <div class="col-lg-4">
+                    <div class="pricing-matte-card p-4 p-md-5 rounded-5 border border-mint bg-matte-card h-100 d-flex flex-column justify-content-between featured-pricing position-relative shadow-2xl">
+                        <div class="badge-featured-pill">BEST VALUE</div>
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="text-white fw-bold mb-0">Smile Artistry</h4>
+                                <span class="badge bg-mint text-dark small fw-bold">Signature</span>
+                            </div>
+                            <p class="text-white-50 small mb-4">World-renowned Swiss porcelain veneer aesthetic transformation.</p>
+                            <div class="price-val-box mb-4">
+                                <span class="display-5 fw-black text-mint font-syne price-text" data-standard="$1,450" data-vip="$1,150">$1,450</span>
+                                <span class="text-white-50">/ veneer unit</span>
+                            </div>
+                            <ul class="list-unstyled text-light-70 very-small space-y-3 mb-5">
+                                <li><i class="fas fa-check text-mint me-2"></i>Virtual 3D AI smile simulation</li>
+                                <li><i class="fas fa-check text-mint me-2"></i>Hand-layered feldspathic porcelain</li>
+                                <li><i class="fas fa-check text-mint me-2"></i>Laser gum margin harmonization</li>
+                                <li><i class="fas fa-check text-mint me-2"></i>10-Year craftsmanship warranty</li>
+                                <li><i class="fas fa-check text-mint me-2"></i>Free custom night guard ($650 value)</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-mint-glow rounded-pill w-100 fw-bold py-3" data-bs-toggle="modal" data-bs-target="#bookModal">Claim Consult + 3D Scan</button>
+                    </div>
+                </div>
+
+                <!-- Tier 3 -->
+                <div class="col-lg-4">
+                    <div class="pricing-matte-card p-4 p-md-5 rounded-5 border border-white-10 bg-matte-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="text-white fw-bold mb-0">Full Arch Rebuild</h4>
+                                <span class="badge bg-secondary-subtle text-white small">Restorative</span>
+                            </div>
+                            <p class="text-white-50 small mb-4">Total architectural smile restoration with precision 3D guided Zirconia implants.</p>
+                            <div class="price-val-box mb-4">
+                                <span class="display-5 fw-black text-white font-syne price-text" data-standard="$18,500" data-vip="$15,200">$18,500</span>
+                                <span class="text-white-50">/ arch</span>
+                            </div>
+                            <ul class="list-unstyled text-light-70 very-small space-y-3 mb-5">
+                                <li><i class="fas fa-check text-mint me-2"></i>Full 3D surgical guide planning</li>
+                                <li><i class="fas fa-check text-mint me-2"></i>Immediate same-day provisional teeth</li>
+                                <li><i class="fas fa-check text-mint me-2"></i>Solid Zirconia permanent bridge</li>
+                                <li><i class="fas fa-check text-mint me-2"></i>Lifetime structural warranty</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-outline-mint rounded-pill w-100 fw-bold py-3" data-bs-toggle="modal" data-bs-target="#bookModal">Request Arch Evaluation</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section py-6 bg-darker">
+        <div class="container">
+            <div class="text-center max-w-700 mx-auto mb-5" data-aos="fade-up">
+                <span class="section-tag text-mint fw-bold small text-uppercase">VERIFIED STORIES</span>
+                <h2 class="display-4 fw-black text-white mb-3">Loved by Celebrities, CEOs &amp; Families</h2>
+                <p class="text-white-50">Over 3,000 clients who transformed their lives with DENTIST 01.</p>
+            </div>
+
+            <div class="row g-4" data-aos="fade-up" data-aos-delay="150">
+                <div class="col-md-4">
+                    <div class="testimonial-matte-card p-4 rounded-4 border border-white-10 bg-matte-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="text-warning mb-3">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="text-light-80 small mb-4">"I had intense dental phobia for 15 years. Dr. Sterling's team completely erased my anxiety with VR goggles and zero-pain laser tech. My porcelain veneers look breathtaking!"</p>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top border-white-10">
+                            <img src="images/asset_06_2f8df547.jpg" alt="David K." class="rounded-circle" width="45" height="45">
+                            <div>
+                                <h6 class="text-white fw-bold mb-0">David Kensington</h6>
+                                <span class="text-white-50 very-small">Managing Partner, Tech VC</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="testimonial-matte-card p-4 rounded-4 border border-white-10 bg-matte-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="text-warning mb-3">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="text-light-80 small mb-4">"The 3D preview made all the difference. Seeing the exact mock-up on my teeth before touching anything gave me 100% confidence. Pure artistry."</p>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top border-white-10">
+                            <img src="images/asset_07_bc88bba5.jpg" alt="Elena Rostova" class="rounded-circle" width="45" height="45">
+                            <div>
+                                <h6 class="text-white fw-bold mb-0">Elena Rostova</h6>
+                                <span class="text-white-50 very-small">Creative Director &amp; Model</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="testimonial-matte-card p-4 rounded-4 border border-white-10 bg-matte-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="text-warning mb-3">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="text-light-80 small mb-4">"The 0% financing was seamless. I received full arch implants and walked out the same afternoon smiling with zero pain. The standard here is unmatched."</p>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top border-white-10">
+                            <img src="images/asset_08_433696f2.jpg" alt="Marcus Sterling" class="rounded-circle" width="45" height="45">
+                            <div>
+                                <h6 class="text-white fw-bold mb-0">Marcus Thorne</h6>
+                                <span class="text-white-50 very-small">Executive Producer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="contact-section py-6">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <span class="section-tag text-mint fw-bold small text-uppercase">VISIT OUR STUDIO</span>
+                    <h2 class="display-4 fw-black text-white mb-4">Step Into a New Standard of Dental Care.</h2>
+                    <p class="text-light-70 mb-4">Private VIP entrance, subterranean valet parking, and discrete luxury treatment suites.</p>
+
+                    <div class="space-y-3 mb-4">
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="fas fa-location-dot text-mint fs-4"></i>
+                            <div>
+                                <h6 class="text-white fw-bold mb-0">Studio Location</h6>
+                                <span class="text-white-50 small">9465 Wilshire Blvd, Suite 800, Beverly Hills, CA 90212</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="fas fa-phone-alt text-mint fs-4"></i>
+                            <div>
+                                <h6 class="text-white fw-bold mb-0">Direct Concierge</h6>
+                                <span class="text-white-50 small">(800) 888-DENTIST / (310) 555-0199</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="fas fa-envelope text-mint fs-4"></i>
+                            <div>
+                                <h6 class="text-white fw-bold mb-0">VIP Inquiries</h6>
+                                <span class="text-white-50 small">concierge@dentist01.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="p-4 p-md-5 rounded-5 border border-mint-subtle bg-matte-card shadow-2xl">
+                        <h3 class="text-white fw-bold mb-2">Book Your VIP Consultation</h3>
+                        <p class="text-white-50 small mb-4">Fill out the quick form below. Our concierge will confirm your slot within 15 minutes.</p>
+
+                        <form id="dentistContactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label text-white small">Your Full Name *</label>
+                                    <input type="text" class="form-control custom-matte-input" placeholder="Victoria Sterling" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-white small">Phone Number *</label>
+                                    <input type="tel" class="form-control custom-matte-input" placeholder="(555) 000-0000" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-white small">Email Address *</label>
+                                    <input type="email" class="form-control custom-matte-input" placeholder="victoria@example.com" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-white small">Treatment of Interest</label>
+                                    <select class="form-select custom-matte-input">
+                                        <option>Swiss Porcelain Veneers</option>
+                                        <option>Full Smile Architecture</option>
+                                        <option>Laser Teeth Whitening</option>
+                                        <option>3D Guided Implants</option>
+                                        <option>Invisalign Aligners</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-white small">Preferred Date</label>
+                                    <input type="date" class="form-control custom-matte-input" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-white small">Preferred Time</label>
+                                    <select class="form-select custom-matte-input">
+                                        <option>Morning (8:00 AM - 12:00 PM)</option>
+                                        <option>Afternoon (12:00 PM - 4:00 PM)</option>
+                                        <option>Evening (4:00 PM - 8:00 PM)</option>
+                                    </select>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-mint-glow btn-lg w-100 rounded-pill fw-bold py-3">
+                                        <i class="fas fa-lock me-2"></i>Secure Confidential Appointment
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5 border-top border-white-10">
+        <div class="container">
+            <div class="row g-4 justify-content-between mb-5">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <div class="brand-logo-gem">
+                            <i class="fa-solid fa-tooth text-mint fs-4"></i>
+                        </div>
+                        <div>
+                            <span class="brand-title">DENTIST 01</span>
+                            <span class="brand-subtitle d-block">AESTHETIC &amp; IMPLANT STUDIO</span>
+                        </div>
+                    </div>
+                    <p class="text-white-50 small mb-4">Elevating smile aesthetics through precision biometric craftsmanship, zero-pain laser technology, and concierge clinical hospitality.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-white fw-bold mb-3">Procedures</h6>
+                    <ul class="list-unstyled text-sm space-y-2 footer-links">
+                        <li><a href="#services">Porcelain Veneers</a></li>
+                        <li><a href="#services">Smile Architecture</a></li>
+                        <li><a href="#services">Laser Whitening</a></li>
+                        <li><a href="#services">3D Implants</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-white fw-bold mb-3">Navigation</h6>
+                    <ul class="list-unstyled text-sm space-y-2 footer-links">
+                        <li><a href="#about">About Studio</a></li>
+                        <li><a href="#comparison">Before / After</a></li>
+                        <li><a href="#quiz">Smile Quiz</a></li>
+                        <li><a href="#pricing">VIP Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="text-white fw-bold mb-3">Accreditations</h6>
+                    <p class="text-white-50 small">American Academy of Cosmetic Dentistry (AACD) Fellow • ADA Accredited • Top 1% Invisalign Diamond Provider</p>
+                </div>
+            </div>
+            <div class="text-center pt-4 border-top border-white-10 text-white-50 small">
+                <p class="mb-0">© 2026 DENTIST 01 Aesthetic Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark border border-mint rounded-5 p-3">
+                <div class="modal-header border-0 pb-0">
+                    <h4 class="modal-title text-white fw-bold"><i class="fas fa-calendar-check text-mint me-2"></i>VIP Appointment Request</h4>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="modalBookingForm">
+                        <div class="mb-3">
+                            <label class="form-label text-white small">Your Full Name</label>
+                            <input type="text" class="form-control custom-matte-input" placeholder="Jane Doe" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-white small">Phone Number</label>
+                            <input type="tel" class="form-control custom-matte-input" placeholder="(555) 000-0000" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-white small">Treatment</label>
+                            <select class="form-select custom-matte-input">
+                                <option>Porcelain Veneers Consult</option>
+                                <option>Smile Architecture &amp; 3D Scan</option>
+                                <option>Laser Teeth Whitening</option>
+                                <option>Dental Implants Consultation</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-mint-glow w-100 rounded-pill py-3 fw-bold mt-2">Confirm Appointment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5.3.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+
+    <!-- Robust Image Fallback Handler -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('img').forEach(function(img) {
+            img.addEventListener('error', function() {
+                if (!this.dataset.fallbackApplied) {
+                    this.dataset.fallbackApplied = 'true';
+                    var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">' +
+                        '<rect width="100%" height="100%" fill="%231e293b"/>' +
+                        '<circle cx="300" cy="200" r="40" fill="%23334155"/>' +
+                        '<text x="50%" y="70%" fill="%2394a3b8" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="middle">PREVIEW IMAGE</text>' +
+                        '</svg>';
+                    this.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+                }
+            });
+        });
+    });
+    </script>
+
+</body>
+</html>
